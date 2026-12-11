@@ -1,16 +1,24 @@
-## Hi there 👋
+ # Hi, I'm Archana Baikana! 👋
 
-<!--
-**Archana-baikana/Archana-Baikana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Aspiring MERN Stack Developer
 
-Here are some ideas to get you started:
+- 🎓 B.Tech Graduate in Artificial Intelligence & Machine Learning.
+- 🌱 Currently learning MERN Stack Development.
+- 💡 Interested in Full Stack Web Development.
+- 🐍 Python Enthusiast.
+- 🎯 Improving my Data Structures & Algorithms skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Skills
+
+- Python
+- HTML & CSS
+- JavaScript
+- React.js
+- Node.js
+- Express.js
+- MongoDB
+- SQL
+
+### 🚀 My Goal
+
+To become a skilled Full Stack Developer and build useful real-world applications.
