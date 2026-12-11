@@ -19,6 +19,6 @@
 - MongoDB
 - SQL
 
-### 🚀 My Goal
+ Connect with me
 
-To become a skilled Full Stack Developer and build useful real-world applications.
+www.linkedin.com/in/archanabaikana
